@@ -1,0 +1,301 @@
+"Feature","Model","Grid_Value","PDP_Full","PDP_LOPO_Mean","PDP_LOPO_SD"
+"Crown_Mean_NDVI","Random Forest (RF)",0.7863,1.9071,1.9419,0.0708
+"Crown_Mean_NDVI","Random Forest (RF)",0.789357142857143,1.9071,1.9419,0.0708
+"Crown_Mean_NDVI","Random Forest (RF)",0.792414285714286,1.9071,1.9419,0.0708
+"Crown_Mean_NDVI","Random Forest (RF)",0.795471428571429,1.9071,1.9419,0.0708
+"Crown_Mean_NDVI","Random Forest (RF)",0.798528571428571,1.9071,1.9419,0.0708
+"Crown_Mean_NDVI","Random Forest (RF)",0.801585714285714,1.9071,1.9419,0.0708
+"Crown_Mean_NDVI","Random Forest (RF)",0.804642857142857,1.8835,1.9208,0.0735
+"Crown_Mean_NDVI","Random Forest (RF)",0.8077,1.8732,1.9095,0.0735
+"Crown_Mean_NDVI","Random Forest (RF)",0.810757142857143,1.8713,1.9026,0.0738
+"Crown_Mean_NDVI","Random Forest (RF)",0.813814285714286,1.8675,1.8938,0.0728
+"Crown_Mean_NDVI","Random Forest (RF)",0.816871428571429,1.8674,1.8937,0.0727
+"Crown_Mean_NDVI","Random Forest (RF)",0.819928571428571,1.8738,1.8994,0.0711
+"Crown_Mean_NDVI","Random Forest (RF)",0.822985714285714,1.8738,1.8994,0.0711
+"Crown_Mean_NDVI","Random Forest (RF)",0.826042857142857,1.8757,1.8981,0.0621
+"Crown_Mean_NDVI","Random Forest (RF)",0.8291,1.8651,1.8911,0.0612
+"Crown_Mean_NDVI","Random Forest (RF)",0.832157142857143,1.8577,1.8858,0.0621
+"Crown_Mean_NDVI","Random Forest (RF)",0.835214285714286,1.8679,1.9031,0.0627
+"Crown_Mean_NDVI","Random Forest (RF)",0.838271428571429,1.8996,1.9237,0.06
+"Crown_Mean_NDVI","Random Forest (RF)",0.841328571428571,1.8997,1.9308,0.0535
+"Crown_Mean_NDVI","Random Forest (RF)",0.844385714285714,1.9049,1.9348,0.0525
+"Crown_Mean_NDVI","Random Forest (RF)",0.847442857142857,1.9292,1.9556,0.0529
+"Crown_Mean_NDVI","Random Forest (RF)",0.8505,2.0187,2.0452,0.104
+"Crown_Mean_NDVI","Random Forest (RF)",0.853557142857143,2.1684,2.1902,0.1023
+"Crown_Mean_NDVI","Random Forest (RF)",0.856614285714286,2.2185,2.2186,0.1091
+"Crown_Mean_NDVI","Random Forest (RF)",0.859671428571429,2.2122,2.2142,0.1157
+"Crown_Mean_NDVI","Random Forest (RF)",0.862728571428572,2.5726,2.5675,0.1332
+"Crown_Mean_NDVI","Random Forest (RF)",0.865785714285714,2.6509,2.6476,0.1005
+"Crown_Mean_NDVI","Random Forest (RF)",0.868842857142857,2.8055,2.7703,0.0815
+"Crown_Mean_NDVI","Random Forest (RF)",0.8719,2.8082,2.7768,0.0761
+"Crown_Mean_NDVI","Random Forest (RF)",0.874957142857143,2.9299,2.9008,0.0783
+"Crown_Mean_NDVI","Random Forest (RF)",0.878014285714286,2.8839,2.8532,0.0636
+"Crown_Mean_NDVI","Random Forest (RF)",0.881071428571429,2.9297,2.8929,0.075
+"Crown_Mean_NDVI","Random Forest (RF)",0.884128571428571,2.9129,2.8741,0.0796
+"Crown_Mean_NDVI","Random Forest (RF)",0.887185714285714,2.7962,2.7792,0.074
+"Crown_Mean_NDVI","Random Forest (RF)",0.890242857142857,2.7693,2.7474,0.0735
+"Crown_Mean_NDVI","Random Forest (RF)",0.8933,2.7757,2.7536,0.0724
+"Crown_Mean_NDVI","Random Forest (RF)",0.896357142857143,2.7761,2.7539,0.0722
+"Crown_Mean_NDVI","Random Forest (RF)",0.899414285714286,2.7754,2.754,0.0722
+"Crown_Mean_NDVI","Random Forest (RF)",0.902471428571429,2.7748,2.7534,0.072
+"Crown_Mean_NDVI","Random Forest (RF)",0.905528571428571,2.7703,2.7494,0.0743
+"Crown_Mean_NDVI","Random Forest (RF)",0.908585714285714,2.7415,2.7303,0.0764
+"Crown_Mean_NDVI","Random Forest (RF)",0.911642857142857,2.7309,2.719,0.0771
+"Crown_Mean_NDVI","Random Forest (RF)",0.9147,2.7173,2.7089,0.0784
+"Crown_Mean_NDVI","Random Forest (RF)",0.917757142857143,2.7201,2.7061,0.0783
+"Crown_Mean_NDVI","Random Forest (RF)",0.920814285714286,2.7201,2.7061,0.0783
+"Crown_Mean_NDVI","Random Forest (RF)",0.923871428571429,2.7201,2.7061,0.0783
+"Crown_Mean_NDVI","Random Forest (RF)",0.926928571428571,2.7201,2.7061,0.0783
+"Crown_Mean_NDVI","Random Forest (RF)",0.929985714285714,2.7201,2.7061,0.0783
+"Crown_Mean_NDVI","Random Forest (RF)",0.933042857142857,2.7024,2.6945,0.0804
+"Crown_Mean_NDVI","Random Forest (RF)",0.9361,2.7523,2.7486,0.0715
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.7863,2.0389,2.0398,0.0451
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.789357142857143,2.0069,2.0087,0.0455
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.792414285714286,1.9761,1.9786,0.0455
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.795471428571429,1.947,1.95,0.0455
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.798528571428571,1.9205,1.9237,0.0455
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.801585714285714,1.8974,1.9005,0.0459
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.804642857142857,1.8786,1.8813,0.0469
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.8077,1.8646,1.8667,0.0487
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.810757142857143,1.8564,1.8575,0.0514
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.813814285714286,1.8544,1.8544,0.0547
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.816871428571429,1.8593,1.8579,0.0584
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.819928571428571,1.8713,1.8685,0.0621
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.822985714285714,1.8909,1.8865,0.0655
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.826042857142857,1.9179,1.9121,0.0682
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.8291,1.9524,1.9451,0.0701
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.832157142857143,1.9941,1.9853,0.071
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.835214285714286,2.0424,2.0323,0.071
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.838271428571429,2.0968,2.0855,0.07
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.841328571428571,2.1565,2.1441,0.0684
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.844385714285714,2.2204,2.2072,0.0665
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.847442857142857,2.2876,2.2735,0.0645
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.8505,2.3569,2.342,0.0628
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.853557142857143,2.4269,2.4113,0.0616
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.856614285714286,2.4966,2.4802,0.0609
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.859671428571429,2.5647,2.5474,0.0606
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.862728571428572,2.6299,2.6116,0.0604
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.865785714285714,2.6911,2.6717,0.0601
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.868842857142857,2.7474,2.7267,0.0593
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.8719,2.7977,2.7758,0.0579
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.874957142857143,2.8415,2.8181,0.0559
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.878014285714286,2.8782,2.8533,0.0537
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.881071428571429,2.9073,2.8809,0.0515
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.884128571428571,2.9287,2.9009,0.0499
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.887185714285714,2.9424,2.9133,0.0494
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.890242857142857,2.9486,2.9184,0.0504
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.8933,2.9475,2.9165,0.0529
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.896357142857143,2.9396,2.9082,0.0566
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.899414285714286,2.9255,2.8941,0.0609
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.902471428571429,2.906,2.8748,0.0654
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.905528571428571,2.8816,2.8512,0.0695
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.908585714285714,2.8533,2.824,0.0729
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.911642857142857,2.8219,2.7941,0.0753
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.9147,2.7882,2.7621,0.0768
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.917757142857143,2.7529,2.7288,0.0771
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.920814285714286,2.7169,2.695,0.0764
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.923871428571429,2.6807,2.6612,0.0748
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.926928571428571,2.6452,2.6279,0.0723
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.929985714285714,2.6107,2.5957,0.0693
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.933042857142857,2.5777,2.565,0.0658
+"Crown_Mean_NDVI","Support Vector Machine (SVM)",0.9361,2.5467,2.536,0.062
+"Intensity_Mean","Random Forest (RF)",3567.43,2.3604,2.3458,0.0585
+"Intensity_Mean","Random Forest (RF)",3714.18285714286,2.3604,2.3458,0.0585
+"Intensity_Mean","Random Forest (RF)",3860.93571428571,2.3338,2.3124,0.0643
+"Intensity_Mean","Random Forest (RF)",4007.68857142857,2.3338,2.3124,0.0643
+"Intensity_Mean","Random Forest (RF)",4154.44142857143,2.3338,2.3124,0.0643
+"Intensity_Mean","Random Forest (RF)",4301.19428571429,2.3016,2.2858,0.0649
+"Intensity_Mean","Random Forest (RF)",4447.94714285714,2.2958,2.2794,0.066
+"Intensity_Mean","Random Forest (RF)",4594.7,2.3074,2.2953,0.0617
+"Intensity_Mean","Random Forest (RF)",4741.45285714286,2.3123,2.3017,0.0623
+"Intensity_Mean","Random Forest (RF)",4888.20571428571,2.3114,2.3016,0.0624
+"Intensity_Mean","Random Forest (RF)",5034.95857142857,2.3116,2.3021,0.0623
+"Intensity_Mean","Random Forest (RF)",5181.71142857143,2.3092,2.3001,0.0629
+"Intensity_Mean","Random Forest (RF)",5328.46428571429,2.3084,2.2975,0.0632
+"Intensity_Mean","Random Forest (RF)",5475.21714285714,2.3098,2.2996,0.0635
+"Intensity_Mean","Random Forest (RF)",5621.97,2.3099,2.2971,0.0663
+"Intensity_Mean","Random Forest (RF)",5768.72285714286,2.3063,2.2908,0.0665
+"Intensity_Mean","Random Forest (RF)",5915.47571428571,2.3687,2.3648,0.085
+"Intensity_Mean","Random Forest (RF)",6062.22857142857,2.3759,2.3716,0.0843
+"Intensity_Mean","Random Forest (RF)",6208.98142857143,2.408,2.4035,0.0867
+"Intensity_Mean","Random Forest (RF)",6355.73428571428,2.4213,2.4217,0.085
+"Intensity_Mean","Random Forest (RF)",6502.48714285714,2.433,2.4313,0.0867
+"Intensity_Mean","Random Forest (RF)",6649.24,2.4158,2.4162,0.0902
+"Intensity_Mean","Random Forest (RF)",6795.99285714286,2.4172,2.4183,0.0912
+"Intensity_Mean","Random Forest (RF)",6942.74571428571,2.4365,2.4329,0.095
+"Intensity_Mean","Random Forest (RF)",7089.49857142857,2.3948,2.3962,0.0894
+"Intensity_Mean","Random Forest (RF)",7236.25142857143,2.3633,2.3651,0.0797
+"Intensity_Mean","Random Forest (RF)",7383.00428571429,2.4291,2.4274,0.0639
+"Intensity_Mean","Random Forest (RF)",7529.75714285714,2.4625,2.4613,0.0587
+"Intensity_Mean","Random Forest (RF)",7676.51,2.4572,2.4498,0.0573
+"Intensity_Mean","Random Forest (RF)",7823.26285714286,2.4342,2.4346,0.0606
+"Intensity_Mean","Random Forest (RF)",7970.01571428571,2.4418,2.4397,0.0616
+"Intensity_Mean","Random Forest (RF)",8116.76857142857,2.4627,2.4673,0.0584
+"Intensity_Mean","Random Forest (RF)",8263.52142857143,2.4667,2.4704,0.0584
+"Intensity_Mean","Random Forest (RF)",8410.27428571429,2.4755,2.4799,0.0588
+"Intensity_Mean","Random Forest (RF)",8557.02714285714,2.4768,2.4811,0.0589
+"Intensity_Mean","Random Forest (RF)",8703.78,2.4827,2.492,0.0584
+"Intensity_Mean","Random Forest (RF)",8850.53285714286,2.4821,2.4877,0.0588
+"Intensity_Mean","Random Forest (RF)",8997.28571428571,2.4662,2.474,0.0554
+"Intensity_Mean","Random Forest (RF)",9144.03857142857,2.4396,2.4544,0.0532
+"Intensity_Mean","Random Forest (RF)",9290.79142857143,2.4261,2.4457,0.0485
+"Intensity_Mean","Random Forest (RF)",9437.54428571428,2.4195,2.441,0.049
+"Intensity_Mean","Random Forest (RF)",9584.29714285714,2.4182,2.4395,0.0487
+"Intensity_Mean","Random Forest (RF)",9731.05,2.4182,2.4395,0.0487
+"Intensity_Mean","Random Forest (RF)",9877.80285714286,2.4177,2.4388,0.0487
+"Intensity_Mean","Random Forest (RF)",10024.5557142857,2.4242,2.4435,0.0482
+"Intensity_Mean","Random Forest (RF)",10171.3085714286,2.4243,2.4437,0.048
+"Intensity_Mean","Random Forest (RF)",10318.0614285714,2.4243,2.4441,0.048
+"Intensity_Mean","Random Forest (RF)",10464.8142857143,2.4373,2.4472,0.0485
+"Intensity_Mean","Random Forest (RF)",10611.5671428571,2.4369,2.4471,0.0485
+"Intensity_Mean","Random Forest (RF)",10758.32,2.4369,2.4471,0.0485
+"Intensity_Mean","Support Vector Machine (SVM)",3567.43,2.2598,2.2501,0.0789
+"Intensity_Mean","Support Vector Machine (SVM)",3714.18285714286,2.2481,2.2396,0.0767
+"Intensity_Mean","Support Vector Machine (SVM)",3860.93571428571,2.2374,2.23,0.0745
+"Intensity_Mean","Support Vector Machine (SVM)",4007.68857142857,2.2281,2.2218,0.0722
+"Intensity_Mean","Support Vector Machine (SVM)",4154.44142857143,2.2204,2.2151,0.0701
+"Intensity_Mean","Support Vector Machine (SVM)",4301.19428571429,2.2146,2.2102,0.0683
+"Intensity_Mean","Support Vector Machine (SVM)",4447.94714285714,2.2109,2.2073,0.0669
+"Intensity_Mean","Support Vector Machine (SVM)",4594.7,2.2094,2.2064,0.0661
+"Intensity_Mean","Support Vector Machine (SVM)",4741.45285714286,2.2104,2.2077,0.0659
+"Intensity_Mean","Support Vector Machine (SVM)",4888.20571428571,2.2138,2.2113,0.0664
+"Intensity_Mean","Support Vector Machine (SVM)",5034.95857142857,2.2197,2.2172,0.0675
+"Intensity_Mean","Support Vector Machine (SVM)",5181.71142857143,2.2279,2.2252,0.0692
+"Intensity_Mean","Support Vector Machine (SVM)",5328.46428571429,2.2385,2.2354,0.0714
+"Intensity_Mean","Support Vector Machine (SVM)",5475.21714285714,2.2513,2.2475,0.0738
+"Intensity_Mean","Support Vector Machine (SVM)",5621.97,2.2659,2.2613,0.0764
+"Intensity_Mean","Support Vector Machine (SVM)",5768.72285714286,2.2823,2.2766,0.0789
+"Intensity_Mean","Support Vector Machine (SVM)",5915.47571428571,2.3,2.2932,0.0814
+"Intensity_Mean","Support Vector Machine (SVM)",6062.22857142857,2.3189,2.3108,0.0835
+"Intensity_Mean","Support Vector Machine (SVM)",6208.98142857143,2.3384,2.329,0.0853
+"Intensity_Mean","Support Vector Machine (SVM)",6355.73428571428,2.3584,2.3475,0.0867
+"Intensity_Mean","Support Vector Machine (SVM)",6502.48714285714,2.3785,2.3662,0.0875
+"Intensity_Mean","Support Vector Machine (SVM)",6649.24,2.3983,2.3846,0.0879
+"Intensity_Mean","Support Vector Machine (SVM)",6795.99285714286,2.4176,2.4025,0.0878
+"Intensity_Mean","Support Vector Machine (SVM)",6942.74571428571,2.4361,2.4197,0.0871
+"Intensity_Mean","Support Vector Machine (SVM)",7089.49857142857,2.4536,2.436,0.0861
+"Intensity_Mean","Support Vector Machine (SVM)",7236.25142857143,2.4699,2.4513,0.0846
+"Intensity_Mean","Support Vector Machine (SVM)",7383.00428571429,2.4849,2.4654,0.0828
+"Intensity_Mean","Support Vector Machine (SVM)",7529.75714285714,2.4984,2.4783,0.0807
+"Intensity_Mean","Support Vector Machine (SVM)",7676.51,2.5106,2.4899,0.0784
+"Intensity_Mean","Support Vector Machine (SVM)",7823.26285714286,2.5212,2.5002,0.0761
+"Intensity_Mean","Support Vector Machine (SVM)",7970.01571428571,2.5305,2.5093,0.0737
+"Intensity_Mean","Support Vector Machine (SVM)",8116.76857142857,2.5385,2.5173,0.0714
+"Intensity_Mean","Support Vector Machine (SVM)",8263.52142857143,2.5452,2.5242,0.0693
+"Intensity_Mean","Support Vector Machine (SVM)",8410.27428571429,2.5508,2.5301,0.0673
+"Intensity_Mean","Support Vector Machine (SVM)",8557.02714285714,2.5554,2.5351,0.0656
+"Intensity_Mean","Support Vector Machine (SVM)",8703.78,2.5592,2.5394,0.0642
+"Intensity_Mean","Support Vector Machine (SVM)",8850.53285714286,2.5623,2.543,0.0631
+"Intensity_Mean","Support Vector Machine (SVM)",8997.28571428571,2.5648,2.5461,0.0623
+"Intensity_Mean","Support Vector Machine (SVM)",9144.03857142857,2.5668,2.5487,0.0618
+"Intensity_Mean","Support Vector Machine (SVM)",9290.79142857143,2.5685,2.551,0.0615
+"Intensity_Mean","Support Vector Machine (SVM)",9437.54428571428,2.5698,2.5528,0.0615
+"Intensity_Mean","Support Vector Machine (SVM)",9584.29714285714,2.5709,2.5544,0.0617
+"Intensity_Mean","Support Vector Machine (SVM)",9731.05,2.5717,2.5557,0.0621
+"Intensity_Mean","Support Vector Machine (SVM)",9877.80285714286,2.5723,2.5566,0.0626
+"Intensity_Mean","Support Vector Machine (SVM)",10024.5557142857,2.5727,2.5573,0.0632
+"Intensity_Mean","Support Vector Machine (SVM)",10171.3085714286,2.5728,2.5576,0.0638
+"Intensity_Mean","Support Vector Machine (SVM)",10318.0614285714,2.5725,2.5575,0.0645
+"Intensity_Mean","Support Vector Machine (SVM)",10464.8142857143,2.5719,2.5569,0.0652
+"Intensity_Mean","Support Vector Machine (SVM)",10611.5671428571,2.5709,2.5559,0.0658
+"Intensity_Mean","Support Vector Machine (SVM)",10758.32,2.5694,2.5543,0.0665
+"Dist_Coast_km","Random Forest (RF)",1.81,2.3905,2.3598,0.0955
+"Dist_Coast_km","Random Forest (RF)",2.81857142857143,2.3995,2.3718,0.097
+"Dist_Coast_km","Random Forest (RF)",3.82714285714286,2.4291,2.3963,0.1016
+"Dist_Coast_km","Random Forest (RF)",4.83571428571429,2.3901,2.3703,0.0881
+"Dist_Coast_km","Random Forest (RF)",5.84428571428571,2.3892,2.37,0.0874
+"Dist_Coast_km","Random Forest (RF)",6.85285714285714,2.3741,2.3513,0.0848
+"Dist_Coast_km","Random Forest (RF)",7.86142857142857,2.3741,2.3513,0.0848
+"Dist_Coast_km","Random Forest (RF)",8.87,2.3871,2.3648,0.077
+"Dist_Coast_km","Random Forest (RF)",9.87857142857143,2.3871,2.3648,0.077
+"Dist_Coast_km","Random Forest (RF)",10.8871428571429,2.3816,2.3592,0.0764
+"Dist_Coast_km","Random Forest (RF)",11.8957142857143,2.3809,2.3584,0.0756
+"Dist_Coast_km","Random Forest (RF)",12.9042857142857,2.3642,2.3363,0.0786
+"Dist_Coast_km","Random Forest (RF)",13.9128571428571,2.3642,2.3364,0.0786
+"Dist_Coast_km","Random Forest (RF)",14.9214285714286,2.2368,2.2177,0.1276
+"Dist_Coast_km","Random Forest (RF)",15.93,2.2371,2.2185,0.1275
+"Dist_Coast_km","Random Forest (RF)",16.9385714285714,2.2506,2.2326,0.1331
+"Dist_Coast_km","Random Forest (RF)",17.9471428571429,2.2506,2.2328,0.1331
+"Dist_Coast_km","Random Forest (RF)",18.9557142857143,2.2506,2.2328,0.1331
+"Dist_Coast_km","Random Forest (RF)",19.9642857142857,2.2197,2.2021,0.1465
+"Dist_Coast_km","Random Forest (RF)",20.9728571428571,2.202,2.1901,0.1507
+"Dist_Coast_km","Random Forest (RF)",21.9814285714286,2.2031,2.1919,0.1513
+"Dist_Coast_km","Random Forest (RF)",22.99,2.6116,2.5897,0.1735
+"Dist_Coast_km","Random Forest (RF)",23.9985714285714,2.6129,2.6204,0.0938
+"Dist_Coast_km","Random Forest (RF)",25.0071428571429,2.6129,2.6204,0.0938
+"Dist_Coast_km","Random Forest (RF)",26.0157142857143,2.5813,2.5952,0.0886
+"Dist_Coast_km","Random Forest (RF)",27.0242857142857,2.586,2.601,0.0875
+"Dist_Coast_km","Random Forest (RF)",28.0328571428571,2.586,2.6008,0.0875
+"Dist_Coast_km","Random Forest (RF)",29.0414285714286,2.586,2.6008,0.0875
+"Dist_Coast_km","Random Forest (RF)",30.05,2.6391,2.6515,0.0915
+"Dist_Coast_km","Random Forest (RF)",31.0585714285714,2.6391,2.6515,0.0915
+"Dist_Coast_km","Random Forest (RF)",32.0671428571429,2.6428,2.6552,0.0931
+"Dist_Coast_km","Random Forest (RF)",33.0757142857143,2.6854,2.7003,0.0852
+"Dist_Coast_km","Random Forest (RF)",34.0842857142857,2.6845,2.6999,0.0851
+"Dist_Coast_km","Random Forest (RF)",35.0928571428571,2.6863,2.7031,0.0839
+"Dist_Coast_km","Random Forest (RF)",36.1014285714286,2.6894,2.7063,0.0813
+"Dist_Coast_km","Random Forest (RF)",37.11,2.6894,2.7063,0.0813
+"Dist_Coast_km","Random Forest (RF)",38.1185714285714,2.6894,2.7063,0.0813
+"Dist_Coast_km","Random Forest (RF)",39.1271428571429,2.6874,2.7148,0.0828
+"Dist_Coast_km","Random Forest (RF)",40.1357142857143,2.6874,2.7148,0.0828
+"Dist_Coast_km","Random Forest (RF)",41.1442857142857,2.6721,2.6984,0.0779
+"Dist_Coast_km","Random Forest (RF)",42.1528571428571,2.6721,2.6984,0.0779
+"Dist_Coast_km","Random Forest (RF)",43.1614285714286,2.6865,2.7103,0.0754
+"Dist_Coast_km","Random Forest (RF)",44.17,2.6865,2.7103,0.0754
+"Dist_Coast_km","Random Forest (RF)",45.1785714285714,2.6619,2.6575,0.1546
+"Dist_Coast_km","Random Forest (RF)",46.1871428571429,2.6619,2.6575,0.1546
+"Dist_Coast_km","Random Forest (RF)",47.1957142857143,2.2253,2.2853,0.1479
+"Dist_Coast_km","Random Forest (RF)",48.2042857142857,2.2253,2.2853,0.1479
+"Dist_Coast_km","Random Forest (RF)",49.2128571428571,2.2253,2.2853,0.1479
+"Dist_Coast_km","Random Forest (RF)",50.2214285714286,2.2253,2.2853,0.1479
+"Dist_Coast_km","Random Forest (RF)",51.23,2.1638,2.2404,0.162
+"Dist_Coast_km","Support Vector Machine (SVM)",1.81,2.2965,2.2813,0.08
+"Dist_Coast_km","Support Vector Machine (SVM)",2.81857142857143,2.2958,2.2798,0.0797
+"Dist_Coast_km","Support Vector Machine (SVM)",3.82714285714286,2.2962,2.2793,0.0797
+"Dist_Coast_km","Support Vector Machine (SVM)",4.83571428571429,2.2978,2.2799,0.08
+"Dist_Coast_km","Support Vector Machine (SVM)",5.84428571428571,2.3005,2.2817,0.0806
+"Dist_Coast_km","Support Vector Machine (SVM)",6.85285714285714,2.3046,2.2847,0.0815
+"Dist_Coast_km","Support Vector Machine (SVM)",7.86142857142857,2.3099,2.289,0.0826
+"Dist_Coast_km","Support Vector Machine (SVM)",8.87,2.3167,2.2947,0.084
+"Dist_Coast_km","Support Vector Machine (SVM)",9.87857142857143,2.3249,2.3018,0.0856
+"Dist_Coast_km","Support Vector Machine (SVM)",10.8871428571429,2.3345,2.3103,0.0874
+"Dist_Coast_km","Support Vector Machine (SVM)",11.8957142857143,2.3455,2.3203,0.0892
+"Dist_Coast_km","Support Vector Machine (SVM)",12.9042857142857,2.3579,2.3316,0.091
+"Dist_Coast_km","Support Vector Machine (SVM)",13.9128571428571,2.3717,2.3444,0.0928
+"Dist_Coast_km","Support Vector Machine (SVM)",14.9214285714286,2.3867,2.3584,0.0945
+"Dist_Coast_km","Support Vector Machine (SVM)",15.93,2.4028,2.3737,0.0959
+"Dist_Coast_km","Support Vector Machine (SVM)",16.9385714285714,2.42,2.3901,0.0972
+"Dist_Coast_km","Support Vector Machine (SVM)",17.9471428571429,2.4381,2.4075,0.0983
+"Dist_Coast_km","Support Vector Machine (SVM)",18.9557142857143,2.457,2.4258,0.099
+"Dist_Coast_km","Support Vector Machine (SVM)",19.9642857142857,2.4763,2.4447,0.0994
+"Dist_Coast_km","Support Vector Machine (SVM)",20.9728571428571,2.4961,2.4641,0.0995
+"Dist_Coast_km","Support Vector Machine (SVM)",21.9814285714286,2.516,2.4839,0.0993
+"Dist_Coast_km","Support Vector Machine (SVM)",22.99,2.5358,2.5037,0.0988
+"Dist_Coast_km","Support Vector Machine (SVM)",23.9985714285714,2.5553,2.5234,0.098
+"Dist_Coast_km","Support Vector Machine (SVM)",25.0071428571429,2.5743,2.5427,0.0968
+"Dist_Coast_km","Support Vector Machine (SVM)",26.0157142857143,2.5925,2.5614,0.0955
+"Dist_Coast_km","Support Vector Machine (SVM)",27.0242857142857,2.6098,2.5793,0.0939
+"Dist_Coast_km","Support Vector Machine (SVM)",28.0328571428571,2.6258,2.5962,0.0922
+"Dist_Coast_km","Support Vector Machine (SVM)",29.0414285714286,2.6403,2.6118,0.0904
+"Dist_Coast_km","Support Vector Machine (SVM)",30.05,2.6532,2.626,0.0885
+"Dist_Coast_km","Support Vector Machine (SVM)",31.0585714285714,2.6643,2.6385,0.0867
+"Dist_Coast_km","Support Vector Machine (SVM)",32.0671428571429,2.6733,2.6491,0.085
+"Dist_Coast_km","Support Vector Machine (SVM)",33.0757142857143,2.6802,2.6578,0.0834
+"Dist_Coast_km","Support Vector Machine (SVM)",34.0842857142857,2.6849,2.6643,0.0821
+"Dist_Coast_km","Support Vector Machine (SVM)",35.0928571428571,2.6871,2.6687,0.0812
+"Dist_Coast_km","Support Vector Machine (SVM)",36.1014285714286,2.6869,2.6707,0.0806
+"Dist_Coast_km","Support Vector Machine (SVM)",37.11,2.6843,2.6704,0.0805
+"Dist_Coast_km","Support Vector Machine (SVM)",38.1185714285714,2.6791,2.6678,0.0809
+"Dist_Coast_km","Support Vector Machine (SVM)",39.1271428571429,2.6715,2.6627,0.0818
+"Dist_Coast_km","Support Vector Machine (SVM)",40.1357142857143,2.6615,2.6554,0.0833
+"Dist_Coast_km","Support Vector Machine (SVM)",41.1442857142857,2.6491,2.6459,0.0853
+"Dist_Coast_km","Support Vector Machine (SVM)",42.1528571428571,2.6346,2.6342,0.0877
+"Dist_Coast_km","Support Vector Machine (SVM)",43.1614285714286,2.618,2.6204,0.0906
+"Dist_Coast_km","Support Vector Machine (SVM)",44.17,2.5995,2.6048,0.0939
+"Dist_Coast_km","Support Vector Machine (SVM)",45.1785714285714,2.5793,2.5875,0.0975
+"Dist_Coast_km","Support Vector Machine (SVM)",46.1871428571429,2.5575,2.5687,0.1013
+"Dist_Coast_km","Support Vector Machine (SVM)",47.1957142857143,2.5345,2.5485,0.1054
+"Dist_Coast_km","Support Vector Machine (SVM)",48.2042857142857,2.5104,2.5273,0.1095
+"Dist_Coast_km","Support Vector Machine (SVM)",49.2128571428571,2.4855,2.5051,0.1136
+"Dist_Coast_km","Support Vector Machine (SVM)",50.2214285714286,2.4601,2.4823,0.1178
+"Dist_Coast_km","Support Vector Machine (SVM)",51.23,2.4343,2.4591,0.1218

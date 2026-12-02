@@ -1,0 +1,21 @@
+"Model","Feature_Scope","Top_Ranked_Formula","LOPO_RMSE","LOPO_MAE","LOPO_R2","Spearman_r"
+"Random Forest","Full Triplet (Drone + Geography)","Crown_Mean_NDVI + Intensity_Mean + Dist_Coast_km",0.566,0.461,0.387,0.591
+"Random Forest","Drone-Only (No Geography)","Crown_Mean_NDVI + Intensity_Mean",0.574,0.476,0.37,0.593
+"Random Forest","Spectral-Only (Optical Only)","Crown_Mean_NDVI",0.627,0.514,0.25,0.529
+"Random Forest","LiDAR-Only","Intensity_Mean",0.833,0.701,-0.327,0.142
+"Random Forest","Geography-Only","Dist_Coast_km",0.687,0.565,0.098,0.469
+"Support Vector Machine","Full Triplet (Drone + Geography)","Crown_Mean_NDVI + Intensity_Mean + Dist_Coast_km",0.574,0.457,0.371,0.579
+"Support Vector Machine","Drone-Only (No Geography)","Crown_Mean_NDVI + Intensity_Mean",0.572,0.463,0.374,0.563
+"Support Vector Machine","Spectral-Only (Optical Only)","Crown_Mean_NDVI",0.564,0.442,0.393,0.592
+"Support Vector Machine","LiDAR-Only","Intensity_Mean",0.772,0.662,-0.14,-0.103
+"Support Vector Machine","Geography-Only","Dist_Coast_km",0.687,0.572,0.098,0.291
+"Linear Mixed-Effects (Raw)","Full Triplet (Drone + Geography)","Crown_Mean_NDVI + Voxel_Core_Shell_Ratio + TPI",0.707,0.603,0.045,0.203
+"Linear Mixed-Effects (Raw)","Drone-Only (No Geography)","Crown_Mean_NDVI + Voxel_Core_Shell_Ratio",0.713,0.607,0.03,0.129
+"Linear Mixed-Effects (Raw)","Spectral-Only (Optical Only)","Crown_Mean_NDVI",0.72,0.614,0.01,0.029
+"Linear Mixed-Effects (Raw)","LiDAR-Only","Voxel_Core_Shell_Ratio",0.781,0.678,-0.167,-0.694
+"Linear Mixed-Effects (Raw)","Geography-Only","TPI",0.786,0.685,-0.182,-0.854
+"OLS Linear Regression","Full Triplet (Drone + Geography)","Crown_Mean_GNDVI + P50_HMax_Ratio + TPI",0.729,0.602,-0.015,0.361
+"OLS Linear Regression","Drone-Only (No Geography)","Crown_Mean_GNDVI + P50_HMax_Ratio",0.723,0.601,0.001,0.358
+"OLS Linear Regression","Spectral-Only (Optical Only)","Crown_Mean_GNDVI",0.784,0.653,-0.173,0.276
+"OLS Linear Regression","LiDAR-Only","P50_HMax_Ratio",0.801,0.708,-0.227,-0.504
+"OLS Linear Regression","Geography-Only","TPI",0.79,0.691,-0.194,-0.876

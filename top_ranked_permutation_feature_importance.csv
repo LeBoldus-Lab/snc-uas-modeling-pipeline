@@ -1,0 +1,7 @@
+"Model","Feature","Baseline_RMSE","Permuted_RMSE","RMSE_Increase","Pct_Inc_RMSE","LOPO_Baseline_RMSE","LOPO_Permuted_RMSE","LOPO_RMSE_Increase","LOPO_Pct_Inc_RMSE"
+"RF","Crown_Mean_NDVI",0.23,0.727,0.497,216.05,0.563,0.843,0.281,49.88
+"RF","Intensity_Mean",0.23,0.333,0.103,44.64,0.563,0.578,0.015,2.73
+"RF","Dist_Coast_km",0.23,0.487,0.257,111.92,0.563,0.623,0.06,10.69
+"SVM","Crown_Mean_NDVI",0.398,0.701,0.303,76.17,0.574,0.808,0.235,40.88
+"SVM","Intensity_Mean",0.398,0.496,0.098,24.61,0.574,0.602,0.029,4.99
+"SVM","Dist_Coast_km",0.398,0.59,0.193,48.43,0.574,0.634,0.06,10.43

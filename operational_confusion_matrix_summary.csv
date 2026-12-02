@@ -1,0 +1,5 @@
+"Model","Threshold_Years","Total_Trees","True_Severe_TP","False_Severe_FP","False_Tolerable_FN","True_Tolerable_TN","Overall_Accuracy_Pct","Producers_Acc_Severe_Pct","Users_Acc_Severe_Pct","Specificity_Pct","Cohens_Kappa"
+"Random Forest",2,48,8,3,5,32,83.33,61.54,72.73,91.43,0.557
+"Support Vector Machine",2,48,8,3,5,32,83.33,61.54,72.73,91.43,0.557
+"Linear Mixed-Effects (Raw)",2,48,0,2,13,33,68.75,0,0,94.29,-0.078
+"OLS Linear (Raw)",2,48,2,3,11,32,70.83,15.38,40,91.43,0.084

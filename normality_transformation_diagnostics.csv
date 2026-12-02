@@ -1,0 +1,2 @@
+"Response_Variable","Tested_Predictors","BoxCox_Lambda","Abs_Diff_From_Unity","Max_Cooks_Distance","Recommended_Transform"
+"Foliage_Retention_2026","Crown_Mean_NDVI + Intensity_Mean + Dist_Coast_km",0.815,0.185,0.09,"No Transform Needed (Identity)"
